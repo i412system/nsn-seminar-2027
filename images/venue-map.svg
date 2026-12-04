@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">当日の会場へのご案内</title><desc id="desc">練馬駅北口から徒歩1分、ココネリ・ホールへの会場案内図。QRコードなし。</desc>
+<rect width="1200" height="360" rx="22" fill="#fff"/>
+<text x="42" y="67" font-size="32" font-weight="700" fill="#526070">当日の会場へのご案内</text>
+<text x="48" y="137" font-size="26" font-weight="600" fill="#4b5563">西武池袋線・西武有楽町線</text>
+<text x="48" y="179" font-size="26" font-weight="600" fill="#4b5563">都営大江戸線</text>
+<text x="48" y="246" font-size="31" font-weight="800" fill="#374151">「練馬」駅　北口徒歩1分</text>
+<!-- map -->
+<path d="M650 30 V315 M550 292 H890" stroke="#b8bdc1" stroke-width="18" stroke-linecap="round" fill="none"/>
+<rect x="720" y="45" width="150" height="112" rx="8" fill="#f0f1f2" stroke="#aeb4b9" stroke-width="4"/>
+<text x="795" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="#606b75">練馬文化</text><text x="795" y="120" text-anchor="middle" font-size="21" font-weight="700" fill="#606b75">センター</text>
+<rect x="715" y="185" width="160" height="48" rx="7" fill="#fff" stroke="#aeb4b9" stroke-width="4"/>
+<text x="795" y="217" text-anchor="middle" font-size="25" font-weight="800" fill="#4b5563">練馬駅</text>
+<rect x="715" y="244" width="160" height="40" rx="7" fill="#fff" stroke="#aeb4b9" stroke-width="3"/>
+<text x="795" y="271" text-anchor="middle" font-size="18" font-weight="700" fill="#6b7280">大江戸線</text>
+<rect x="520" y="145" width="165" height="88" rx="7" fill="#e21f26"/>
+<text x="602" y="179" text-anchor="middle" font-size="23" font-weight="800" fill="#fff">Coconeri</text>
+<text x="602" y="211" text-anchor="middle" font-size="21" font-weight="800" fill="#fff">ココネリ・ホール</text>
+<path d="M685 189 H715" stroke="#e21f26" stroke-width="5"/>
+<text x="520" y="260" font-size="17" fill="#64748b">区民・産業プラザ 3階</text>
+<path d="M480 210 H520 M875 210 H910" stroke="#475569" stroke-width="4" stroke-dasharray="8 7"/>
+<text x="895" y="195" font-size="17" fill="#64748b">北口</text>
+<!-- decorative paw prints -->
+<g fill="#f5d900" transform="translate(960 85)"><ellipse cx="0" cy="24" rx="14" ry="18"/><circle cx="-17" cy="3" r="7"/><circle cx="-5" cy="-8" r="7"/><circle cx="9" cy="-8" r="7"/><circle cx="22" cy="4" r="7"/></g>
+<g fill="#f5d900" transform="translate(1030 120) scale(.82)"><ellipse cx="0" cy="24" rx="14" ry="18"/><circle cx="-17" cy="3" r="7"/><circle cx="-5" cy="-8" r="7"/><circle cx="9" cy="-8" r="7"/><circle cx="22" cy="4" r="7"/></g>
+<text x="920" y="235" font-size="22" font-weight="800" fill="#d52ac2">お車等を利用しての</text><text x="920" y="272" font-size="22" font-weight="800" fill="#d52ac2">来場はご遠慮下さい</text>
+</svg>
